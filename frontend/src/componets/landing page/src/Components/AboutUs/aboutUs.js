@@ -49,13 +49,7 @@ const AboutUs = () => {
                   <p>Feedback: {review.review}</p>
                 </div>
               ))}
-              {ratings.map((review, index) => (
-                <div className="review-box" key={`copy-${index}`}>
-                  <h3>{review.Name}</h3>
-                  <p>Stars: {"★".repeat(review.stars)}</p>
-                  <p>Feedback: {review.review}</p>
-                </div>
-              ))}
+                
             </div>
           )}
         </div>
